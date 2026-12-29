@@ -1,0 +1,3 @@
+#define SECRET_SSID "Wokwi-GUEST"
+#define SECRET_PASS ""
+#define SECRET_API_KEY "YOUR_API_KEY_HERE"
